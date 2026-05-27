@@ -1,0 +1,8 @@
+*.ex5
+*.log
+*.tmp
+
+# MetaTrader tester and runtime outputs
+MQL5/Logs/
+MQL5/Profiles/
+MQL5/Tester/
